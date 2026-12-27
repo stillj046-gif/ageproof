@@ -1,0 +1,4 @@
+/* contrast-fix 2026-12-26 */
+.stat.blue{background:linear-gradient(140deg,#8fc0ff,#4a90ff);color:#04122e}
+.stat.blue span{opacity:1;color:#04122e}
+html[data-theme="dark"] input::placeholder,html[data-theme="dark"] textarea::placeholder{color:#b9c8ec;opacity:1}
